@@ -73,7 +73,6 @@
 <img width="377" alt="Scherm­afbeelding 2024-10-15 om 23 19 56" src="https://github.com/user-attachments/assets/79332346-07f3-4d3a-9ba3-d73cba92fcd3">
 
 
-
 2
 * Pagina Staat Geen Cache voor Terug/Vooruit Navigatie Toe
 * Probleem: De pagina maakt niet goed gebruik van de cache bij terug- of vooruitnavigatie.
@@ -85,6 +84,8 @@
 * Probleem: De belangrijkste afbeelding op de pagina laadt te laat.
 * Oplossing: Gebruik preload om deze afbeelding eerder te laden:
 * link rel="preload" href="hoofd-afbeelding.jpg" as="image"
+<img width="399" alt="Scherm­afbeelding 2024-10-15 om 23 31 14" src="https://github.com/user-attachments/assets/5ea5423c-9e64-4364-9b10-fab355bf1ad9">
+
 
 4
 * Gebruik Videobestanden Voor Animaties
@@ -94,12 +95,17 @@ video autoplay loop muted
     source src="animatie.mp4" type="video/mp4"
 /video
 
+<img width="415" alt="Scherm­afbeelding 2024-10-15 om 23 32 00" src="https://github.com/user-attachments/assets/df96b49d-93f3-435e-88b0-1f241893c068">
+
 
 5
+
 * Statische Bestanden Goed Cachen
 * Probleem: Sommige bestanden (zoals scripts en afbeeldingen) worden niet goed gecachet.
 * Oplossing:
 * Cache-Control: max-age=31536000, immutable
+
+<img width="395" alt="Scherm­afbeelding 2024-10-15 om 23 32 26" src="https://github.com/user-attachments/assets/1be03500-ad3f-44f1-bfb8-0470b558efef">
 
 
 6. 
@@ -110,6 +116,7 @@ img
   width: 100%;
   height: auto;
 
+<img width="402" alt="Scherm­afbeelding 2024-10-15 om 23 33 58" src="https://github.com/user-attachments/assets/e7163ac4-a76d-4928-96a2-83f38ab8badf">
 
 ## Best Practices 74%
 
