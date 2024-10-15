@@ -35,10 +35,9 @@ Een klein verbeterpunt is de laadtijd; deze kan soms wat traag zijn, wat frustre
 
 
 ## Gebruikte Tools
-VoiceOver (Mac) - Voor het testen van de toegankelijkheid met een screen reader.
-Color Contrast Analyzer - Om te controleren of de kleuren op de website voldoende contrast hebben.
-[Color Contrast Analyzer Chrome-extensie](https://chromewebstore.google.com/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll)
-Toetsenbordnavigatie - Om te controleren of de website goed navigeerbaar is met alleen het toetsenbord.
+* VoiceOver (Mac) - Voor het testen van knoppen, links en de leesbaarheid van content door screen readers.
+* Color Contrast Analyzer - Om ervoor te zorgen dat tekst goed leesbaar is door te controleren of de contrastverhouding aan de WCAG-normen voldoet.
+* Toetsenbordnavigatie - Om te testen of de gebruiker logisch door de website kan navigeren zonder muis.
 
 ## Conclusie
 De TrainMore-website scoort goed op contrast, leesbaarheid, en gebruiksvriendelijkheid. Toch zijn er enkele verbeterpunten die de toegankelijkheid en prestaties kunnen verbeteren:
